@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "打开 App 会自动检查更新，底部提示条点「立即更新」即可升级；换词不重复出图也保留"
+  "note": "断点续看：关掉 App 再打开，自动回到上次的词和位置继续往下刷；「我的」里可关掉"
 }

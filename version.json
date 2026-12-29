@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "相关关键词自动合并，图量大幅提升"
+  "note": "修复提前到底，堆糖单词可翻到 700 张"
 }

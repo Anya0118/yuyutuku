@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.08",
-  "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "16 个题材全部接入索引库（共 63665 张）：女生头像/黑白头像/表情包/动漫壁纸/星空/樱花/猫咪/狗狗/风景/海边/穿搭/美食/手账/卧室装修/简笔画/粉色系"
+  "versionCode": 21,
+  "versionName": "0.09",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Anya0118/yuyutuku@main/yuyutuku.apk",
+  "note": "修「检查更新」失败：改用国内可直连的镜像源；16 个题材索引库（63665 张）仍在内"
 }

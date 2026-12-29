@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.09",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Anya0118/yuyutuku@main/yuyutuku.apk",
-  "note": "修「检查更新」失败：改用国内可直连的镜像源；16 个题材索引库（63665 张）仍在内"
+  "versionCode": 22,
+  "versionName": "0.10",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
+  "note": "修「检查更新」失败：更新源改走国内可直连的代理镜像；16 个题材索引库（63665 张）都在"
 }

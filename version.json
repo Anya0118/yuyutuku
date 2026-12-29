@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "堆糖接入站内索引，单关键词可翻过千张"
+  "note": "同题材词库加厚：女头等关键词自动扩展成 14 种同义说法，跨词去重后总量约 3000-8000 张"
 }

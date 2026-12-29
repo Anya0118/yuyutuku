@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "修复启动闪退"
+  "note": "相关关键词自动合并，图量大幅提升"
 }

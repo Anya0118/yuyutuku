@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "0.07",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "新增下拉补新图：在图库顶部往下拉一下，就从图源实时补一批没看过的图"
+  "note": "女头索引库上线（14517 张）：搜女头先放库里的图，滑到底再实时补；下拉刷新仍可实时补新"
 }

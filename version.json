@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "断点续看：关掉 App 再打开，自动回到上次的词和位置继续往下刷；「我的」里可关掉"
+  "note": "新增下拉补新图：在图库顶部往下拉一下，就从图源实时补一批没看过的图"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/Anya0118/yuyutuku/main/yuyutuku.apk",
-  "note": "修复提前到底，堆糖单词可翻到 700 张"
+  "note": "堆糖接入站内索引，单关键词可翻过千张"
 }
